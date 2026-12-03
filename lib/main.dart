@@ -1,8 +1,8 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
+
 import 'app.dart';
 import 'core/services/hive_service.dart';
 import 'injection.dart';
-
 export 'app.dart';
 
 void main() async {

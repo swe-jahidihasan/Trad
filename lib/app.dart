@@ -18,7 +18,7 @@ class MyApp extends StatelessWidget {
           debugShowCheckedModeBanner: false,
           theme: AppTheme.lightTheme(context),
           darkTheme: AppTheme.darkTheme(context),
-          themeMode: ThemeMode.dark,
+          themeMode: ThemeMode.light,
         );
       },
     );

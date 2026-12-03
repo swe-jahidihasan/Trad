@@ -34,7 +34,7 @@ class CustomImage extends StatelessWidget {
     if (imageType == ImageType.svg) {
       imageWidget = SvgPicture.asset(
         imageSrc,
-        color: context.isDark ? UColors.white : UColors.black,
+        // color: context.isDark ? UColors.white : UColors.primary,
         height: size,
         width: size,
         fit: fit ?? BoxFit.contain,
@@ -42,7 +42,7 @@ class CustomImage extends StatelessWidget {
     } else {
       imageWidget = Image.asset(
         imageSrc,
-        color: context.isDark ? UColors.white : UColors.black,
+        // color: context.isDark ? UColors.white : UColors.primary,
         height: size,
         width: size,
         fit: fit ?? BoxFit.contain,

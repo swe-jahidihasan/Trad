@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:trade_app/core/common/widets/custom_image.dart';
 import 'package:trade_app/core/constants/app_assets.dart';
 import 'package:trade_app/core/constants/colors.dart';
